@@ -75,7 +75,7 @@ The dataset contains transaction dates, descriptions, amounts, balances, transac
 ![Final Dashboard](Screenshots/final_dashboard.png)
 
 ## How to Run
-1. Download `SpendDNA.ipynb` from this repository.
+1. Download `SpendDNA_TayyebahKhan.ipynb` from this repository.
 2. Open [Google Colab](https://colab.research.google.com/).
 3. Upload the notebook.
 4. Upload your own transaction dataset when prompted by the notebook.
