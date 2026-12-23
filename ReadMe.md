@@ -57,22 +57,22 @@ The dataset contains transaction dates, descriptions, amounts, balances, transac
 ## Project Screenshots
 
 ### Spending Overview
-![Spending Overview](screenshots/spending_overview.png)
+![Spending Overview](Screenshots/spending_overview.png)
 
 ### Category Analysis
-![Category Analysis](screenshots/category_analysis.png)
+![Category Analysis](Screenshots/category_analysis.png)
 
 ### Monthly Trends
-![Monthly Trends](screenshots/monthly_trends.png)
+![Monthly Trends](Screenshots/monthly_trends.png)
 
 ### Time-of-Day Analysis
-![Time Analysis](screenshots/time_analysis.png)
+![Time Analysis](Screenshots/time_analysis.png)
 
 ### Anomaly Detection
-![Anomaly Detection](screenshots/anomaly_detection.png)
+![Anomaly Detection](Screenshots/anomaly_detection.png)
 
 ### Final Dashboard
-![Final Dashboard](screenshots/final_dashboard.png)
+![Final Dashboard](Screenshots/final_dashboard.png)
 
 ## How to Run
 1. Download `SpendDNA.ipynb` from this repository.
